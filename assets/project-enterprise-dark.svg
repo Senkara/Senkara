@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" role="img" aria-labelledby="title desc">
+<title id="title">Enterprise AI Assistant — In development</title>
+<desc id="desc">OpenAI and Anthropic chat with streaming responses and in-memory conversation history. An early-stage FastAPI backend. Python · FastAPI · LLM APIs</desc>
+<rect x="0.5" y="0.5" width="419" height="189" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x="22" y="22" width="3" height="11" rx="1.5" fill="#58a6ff"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+<text x="32" y="31" font-size="9.5" font-weight="600" letter-spacing="0.7" fill="#9da7b3">AI &amp; LLM ENGINEERING</text>
+<rect x="292" y="17" width="107" height="23" rx="11.5" fill="#262015"/><text x="345.5" y="32" text-anchor="middle" font-size="10.5" font-weight="600" fill="#d29922">In development</text>
+<text x="22" y="66" font-size="18" font-weight="600" fill="#58a6ff">Enterprise AI Assistant</text>
+<text x="22" y="94" font-size="13" fill="#e6edf3">OpenAI and Anthropic chat with streaming</text>
+<text x="22" y="114" font-size="13" fill="#e6edf3">responses and in-memory conversation history.</text>
+<text x="22" y="134" font-size="13" fill="#e6edf3">An early-stage FastAPI backend.</text>
+<path d="M22 151H398" stroke="#30363d"/>
+<text x="22" y="174" font-size="11.5" fill="#9da7b3">Python · FastAPI · LLM APIs</text>
+<text x="396" y="174" text-anchor="end" font-size="14" fill="#58a6ff">↗</text>
+</g>
+</svg>
