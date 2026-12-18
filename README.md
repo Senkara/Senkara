@@ -32,9 +32,15 @@ I'm a final-year Software Engineering student at Izmir University of Economics, 
 
 <p align="center">
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-studyroute-dark.svg">
-    <img src="./assets/portfolio-studyroute-light.svg" width="48%" alt="StudyRoute — Question classification and an LLM-powered educational assistant. Python · Scikit-learn · NLP">
+   <a href="https://github.com/Senkara/studyroute">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" 
+            srcset="./assets/portfolio-studyroute-dark.svg">
+    <img src="./assets/portfolio-studyroute-light.svg" 
+         width="48%" 
+         alt="StudyRoute — Question classification and LLM-powered educational assistant">
   </picture>
+</a>
 <a href="https://github.com/efesahinn/Wardrobe/tree/feature/digital-wardrobe">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-wardrobe-dark.svg">
