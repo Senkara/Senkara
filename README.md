@@ -31,15 +31,12 @@ I'm a final-year Software Engineering student at Izmir University of Economics, 
 ## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Senkara/studyroute">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"
-              srcset="./assets/portfolio-studyroute-dark.svg?v=2">
-      <img src="./assets/portfolio-studyroute-light.svg?v=2"
-           width="48%"
-           alt="StudyRoute — Question classification and LLM-powered educational assistant">
-    </picture>
-  </a>
+  <a href="https://github.com/Senkara/studyroute"><picture>
+  <source media="(prefers-color-scheme: dark)"
+          srcset="./assets/portfolio-studyroute-dark-v2.svg">
+  <img src="./assets/portfolio-studyroute-light-v2.svg"
+       width="48%" alt="StudyRoute">
+</picture></a>
 <a href="https://github.com/efesahinn/Wardrobe/tree/feature/digital-wardrobe">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-wardrobe-dark.svg">
